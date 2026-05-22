@@ -1,0 +1,7 @@
+# Ignore compiled binary files
+*.exe
+contactBook.exe
+
+# Ignore local contact databases
+contact.txt
+contact_report.txt
